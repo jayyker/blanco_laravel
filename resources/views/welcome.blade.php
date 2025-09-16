@@ -129,4 +129,8 @@
             </div>
         </div>
     </body>
+    <!-- ...existing code... -->
+<script src="{{ mix('js/app.js') }}"></script>
+</body>
+<!-- ...existing code... -->
 </html>

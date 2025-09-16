@@ -13,3 +13,6 @@ require('./bootstrap');
  */
 
 require('./components/Example');
+// ...existing code...
+console.log('Hello from app.js!');
+// ...existing code...
